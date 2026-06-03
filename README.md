@@ -120,20 +120,9 @@
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
 
-### ⚙️ &nbsp;GitHub Analytics
 
-<p align="center">
-  <a href="https://github.com/hexed-Goblin">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hexed-Goblin&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  </a>
-  <a href="https://github.com/hexed-Goblin">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hexed-Goblin&layout=compact&langs_count=8&theme=algolia"/>
-  </a>
-</p>
 
-<p align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=hexed-Goblin&theme=algolia&hide_border=true"/>
-</p>
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
