@@ -8,11 +8,6 @@
 
 <img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270"/>
 
-- 🎓 Pursuing **B.Tech CSE (AI & ML)**
-
-- 🤖 Exploring **Machine Learning, Deep Learning & Generative AI**
-
-- 🚀 Building intelligent applications powered by AI
 
 - 🌱 Currently learning **Scalable AI Systems & Advanced Deep Learning**
 
